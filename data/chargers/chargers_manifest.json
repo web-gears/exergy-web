@@ -1,8 +1,8 @@
 {
-  "version": 20261206,
+  "version": 20261213,
   "min_app_version": 20010,
-  "published_at": "2026-12-06T09:52:41Z",
-  "download_url": "https://exergy.science/data/chargers/chargers_20261206.db.gz",
+  "published_at": "2026-12-13T15:31:14Z",
+  "download_url": "https://exergy.science/data/chargers/chargers_20261213.db.gz",
   "fallback_url": "https://exergy.science/data/chargers/chargers_latest.db.gz",
   "sha256": "9513db168278e8795172af2a1159a3b684cf407c5beb3788877ddc9d14893bcb",
   "size_compressed_bytes": 7645,
