@@ -1,11 +1,11 @@
 {
-  "version": 20261220,
+  "version": 20261227,
   "min_app_version": 20010,
-  "published_at": "2026-12-20T07:35:40Z",
-  "download_url": "https://exergy.science/data/chargers/chargers_20261220.db.gz",
+  "published_at": "2026-12-27T08:10:50Z",
+  "download_url": "https://exergy.science/data/chargers/chargers_20261227.db.gz",
   "fallback_url": "https://exergy.science/data/chargers/chargers_latest.db.gz",
-  "sha256": "9513db168278e8795172af2a1159a3b684cf407c5beb3788877ddc9d14893bcb",
-  "size_compressed_bytes": 7645,
-  "size_uncompressed_bytes": 32768,
-  "station_count": 82
+  "sha256": "f11775f3a399e859e73aec2bf6e5a753185342f984c272bb9d3abdbe64b08688",
+  "size_compressed_bytes": 535189,
+  "size_uncompressed_bytes": 1277952,
+  "station_count": 7379
 }
